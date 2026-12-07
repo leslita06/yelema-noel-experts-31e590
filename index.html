@@ -417,7 +417,7 @@ const nom=E.art?`${E.art} ${E.p}`:E.p;
 const lui=pn?"lui":(E.f?"elle":"il");
 const carteImg=k=>A(k==="pere-noel"?"img/pere-noel.jpg":`img/carte-${k}.jpg`);
 const page=k=>SEUL?`landing-noel-${k}.html`:`?e=${k}${q.get("logo")?"&logo="+q.get("logo"):""}`;
-if(q.get("logo")==="a") document.body.classList.add("logo-a");
+if(q.get("logo")!=="b") document.body.classList.add("logo-a");
 
 document.title=`${E.titre}, offert par ${nom} | Yelema`;
 document.documentElement.style.setProperty("--carte",E.c[0]);
